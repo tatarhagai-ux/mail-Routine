@@ -46,7 +46,7 @@ def generate_digest(items):
     today = datetime.now().strftime("%d/%m/%Y")
 
     response = client.messages.create(
-        model="claude-opus-4-7",
+        model="claude-sonnet-5",
         max_tokens=700,
         messages=[
             {
